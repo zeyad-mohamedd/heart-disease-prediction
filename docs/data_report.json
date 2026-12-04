@@ -1,0 +1,8 @@
+{
+  "rows": 303,
+  "missing_values": 6,
+  "rows_after_dropping_missing": 297,
+  "duplicates": 0,
+  "rows_after_cleaning": 297,
+  "disease_rate": 0.461
+}

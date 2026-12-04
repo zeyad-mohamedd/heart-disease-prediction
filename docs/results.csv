@@ -1,0 +1,11 @@
+group,model,train_rows,test_rows,test_accuracy,precision,recall,f1,cv_accuracy_mean,cv_accuracy_std
+male,KNN (k=5),160,41,0.78,0.792,0.826,0.809,0.781,0.065
+male,Random Forest (100 trees),160,41,0.805,0.8,0.87,0.833,0.796,0.08
+male,Logistic Regression,160,41,0.805,0.778,0.913,0.84,0.811,0.061
+male,SVM (RBF),160,41,0.829,0.808,0.913,0.857,0.796,0.062
+male,Decision Tree,160,41,0.732,0.75,0.783,0.766,0.721,0.044
+female,KNN (k=5),76,20,0.8,0.667,0.4,0.5,0.864,0.043
+female,Random Forest (100 trees),76,20,0.8,1.0,0.2,0.333,0.895,0.034
+female,Logistic Regression,76,20,0.85,1.0,0.4,0.571,0.833,0.052
+female,SVM (RBF),76,20,0.85,1.0,0.4,0.571,0.895,0.034
+female,Decision Tree,76,20,0.65,0.25,0.2,0.222,0.823,0.062
